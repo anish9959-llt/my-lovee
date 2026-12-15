@@ -1,0 +1,347 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f8e9e7">
+    <title>Four Months of Us ♡</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- PASSCODE SCREEN -->
+    <section id="lock">
+        <div class="lock-card">
+            <div class="lock-decoration">🌷 ✿ 🌸</div>
+
+            <div class="passcode-display" id="passcodeDisplay">
+                <span>○</span>
+                <span>○</span>
+                <span>○</span>
+                <span>○</span>
+            </div>
+
+            <div class="keypad">
+                <button class="key" data-number="1">1</button>
+                <button class="key" data-number="2">2</button>
+                <button class="key" data-number="3">3</button>
+
+                <button class="key" data-number="4">4</button>
+                <button class="key" data-number="5">5</button>
+                <button class="key" data-number="6">6</button>
+
+                <button class="key" data-number="7">7</button>
+                <button class="key" data-number="8">8</button>
+                <button class="key" data-number="9">9</button>
+
+                <button class="key" id="clearKey">⌫</button>
+                <button class="key" data-number="0">0</button>
+                <button class="key" id="enterKey">↵</button>
+            </div>
+
+            <div id="lockMessage">♡</div>
+        </div>
+    </section>
+
+
+    <!-- FULL-SCREEN FLOWER INTRO -->
+    <div class="flower-intro-overlay" id="flowerIntro" aria-hidden="true">
+        <div class="flower-rings" id="flowerRings"></div>
+    </div>
+
+
+    <!-- WELCOME SECTION -->
+    <section id="flowers" class="screen">
+        <div class="flower-container">
+
+            <div class="welcome-flower reveal">💐</div>
+
+            <p class="eyebrow reveal">
+                A little corner of the universe
+            </p>
+
+            <h1 class="reveal">Four Months of Us</h1>
+
+            <p class="welcome-text reveal">
+                Four months, countless little moments,
+                and a thousand more things I still want
+                to experience with you.
+            </p>
+
+            <p class="small-note reveal">
+                Scroll a little. There's more.
+            </p>
+
+            <div class="scroll-indicator reveal">↓</div>
+
+        </div>
+    </section>
+
+
+    <!-- LETTER SECTION -->
+    <section id="letter" class="screen">
+        <div class="letter-container">
+
+            <p class="eyebrow reveal">A letter for you</p>
+
+            <h1 class="reveal">To My Favourite Person</h1>
+
+            <div class="letter-paper">
+
+                <p class="reveal">My love,</p>
+
+                <p class="reveal">
+                    Four months. Somehow, that sounds like such
+                    a small amount of time when I say it out loud,
+                    but when I think about everything we've shared,
+                    it feels like so much more.
+                </p>
+
+                <p class="reveal">
+                    There are things I still find difficult to
+                    put into words. Not because I don't have
+                    anything to say, but because sometimes
+                    words feel too small for what I mean.
+                </p>
+
+                <p class="reveal">
+                    I'm grateful for the ordinary moments,
+                    the conversations, the laughter, and even
+                    the quiet days. I hope we keep collecting
+                    moments like these, one day at a time.
+                </p>
+
+                <p class="reveal">
+                    I don't know exactly what every day ahead
+                    will look like, but I know I want to keep
+                    showing up, learning, growing, and making
+                    memories with you.
+                </p>
+
+                <p class="reveal">
+                    Happy four months to us. Here's to all
+                    the days we haven't lived yet.
+                </p>
+
+                <p class="letter-signature reveal">
+                    With all my heart,<br>
+                    Yours.
+                </p>
+
+            </div>
+
+            <div class="poem-link-wrap reveal">
+                <p>And if a letter wasn't enough...</p>
+
+                <button class="poem-navigation" onclick="goToPoems()">
+                    There's more I want you to read ↓
+                </button>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- POEMS SECTION -->
+    <section id="poems" class="screen">
+        <div class="poem-container">
+
+            <p class="eyebrow reveal">A few words, in another form</p>
+
+            <h1 class="reveal">Little Pieces of My Heart</h1>
+
+            <article class="poem-paper">
+
+                <p class="poem-number reveal">POEM 01</p>
+
+                <h2 class="reveal">Still, I Choose You</h2>
+
+                <div class="poem-text">
+                    <p class="reveal">Some stories don't need a perfect beginning,</p>
+                    <p class="reveal">Some hearts take the longest roads.</p>
+                    <p class="reveal">And somewhere between all the silence,</p>
+                    <p class="reveal">I found a place that felt like home.</p>
+
+                    <p class="reveal">Four months may sound like a little while,</p>
+                    <p class="reveal">But there's so much I wish to say.</p>
+                    <p class="reveal">And if I had to choose all over again,</p>
+                    <p class="reveal">I'd still choose you, every day.</p>
+                </div>
+
+                <p class="poem-signature reveal">— Yours, always.</p>
+
+            </article>
+
+
+            <article class="poem-paper">
+
+                <p class="poem-number reveal">POEM 02</p>
+
+                <h2 class="reveal">More Days to Come</h2>
+
+                <div class="poem-text">
+                    <p class="reveal">Here's to the days we haven't seen,</p>
+                    <p class="reveal">To every place we've yet to go.</p>
+                    <p class="reveal">To silly jokes and quiet evenings,</p>
+                    <p class="reveal">And all the little things we'll know.</p>
+
+                    <p class="reveal">To every season still ahead,</p>
+                    <p class="reveal">To every memory yet to start.</p>
+                    <p class="reveal">Four months are just a beginning,</p>
+                    <p class="reveal">Of something written in our hearts.</p>
+                </div>
+
+                <p class="poem-signature reveal">
+                    — For all that is yet to come.
+                </p>
+
+            </article>
+
+        </div>
+    </section>
+
+
+    <!-- PHOTO GALLERY -->
+    <section id="memories" class="screen">
+        <div class="memories-container">
+
+            <p class="eyebrow reveal">Little moments, kept forever</p>
+
+            <h1 class="reveal">Our Little Gallery</h1>
+
+            <p class="section-description reveal">
+                Nine little frames. A thousand feelings.
+            </p>
+
+            <div class="photo-grid">
+
+                <div class="polaroid reveal">
+                    <img src="photos/photo1.jpg" alt="Our memory 1">
+                    <p>Memory 01</p>
+                </div>
+
+                <div class="polaroid reveal">
+                    <img src="photos/photo2.jpg" alt="Our memory 2">
+                    <p>Memory 02</p>
+                </div>
+
+                <div class="polaroid reveal">
+                    <img src="photos/photo3.jpg" alt="Our memory 3">
+                    <p>Memory 03</p>
+                </div>
+
+                <div class="polaroid reveal">
+                    <img src="photos/photo4.jpg" alt="Our memory 4">
+                    <p>Memory 04</p>
+                </div>
+
+                <div class="polaroid reveal">
+                    <img src="photos/photo5.jpg" alt="Our memory 5">
+                    <p>Memory 05</p>
+                </div>
+
+                <div class="polaroid reveal">
+                    <img src="photos/photo6.jpg" alt="Our memory 6">
+                    <p>Memory 06</p>
+                </div>
+
+                <div class="polaroid reveal">
+                    <img src="photos/photo7.jpg" alt="Our memory 7">
+                    <p>Memory 07</p>
+                </div>
+
+                <div class="polaroid reveal">
+                    <img src="photos/photo8.jpg" alt="Our memory 8">
+                    <p>Memory 08</p>
+                </div>
+
+                <div class="polaroid reveal">
+                    <img src="photos/photo9.jpg" alt="Our memory 9">
+                    <p>Memory 09</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+
+
+<!-- SONGS SECTION -->
+<section id="songs" class="screen">
+    <div class="songs-container">
+
+        <p class="eyebrow reveal">A soundtrack of us</p>
+
+        <h1 class="reveal">Our Top Songs</h1>
+
+        <p class="section-description reveal">
+            Some songs just sound a little different
+            when they remind you of someone. If I could put
+            some of my feelings into music, these would be the
+            songs that would play in the background of our story.
+        </p>
+
+        <!-- SONG 01 -->
+        <a class="song-card reveal"
+           href="https://www.youtube.com/watch?v=7SaM24Cjzj0"
+           target="_blank" rel="noopener noreferrer">
+
+            <span class="song-number">01</span>
+            <span class="song-info">
+                <strong>Kasari Bhanu</strong>
+                <small>Swoopna Suman</small>
+            </span>
+            <span class="song-arrow">↗</span>
+        </a>
+
+        <!-- SONG 02 -->
+        <a class="song-card reveal"
+           href="https://www.youtube.com/watch?v=yKNxeF4KMsY"
+           target="_blank" rel="noopener noreferrer">
+
+            <span class="song-number">02</span>
+            <span class="song-info">
+                <strong>Yellow</strong>
+                <small>Coldplay</small>
+            </span>
+            <span class="song-arrow">↗</span>
+        </a>
+
+        <!-- SONG 03 -->
+        <a class="song-card reveal"
+           href="https://www.youtube.com/watch?v=YPeHGoGhHxg"
+           target="_blank" rel="noopener noreferrer">
+
+            <span class="song-number">03</span>
+            <span class="song-info">
+                <strong>Those Eyes</strong>
+                <small>New West</small>
+            </span>
+            <span class="song-arrow">↗</span>
+        </a>
+
+        <div class="final-message reveal">
+            <h2>And this is only the beginning.</h2>
+
+            <p>
+                Maybe one day we'll have a song for every
+                little memory, every adventure, every laugh,
+                and every moment that makes our story ours.
+                Until then, let's keep making memories worth
+                putting into music.
+            </p>
+
+            <span>♡</span>
+        </div>
+
+    </div>
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
+
